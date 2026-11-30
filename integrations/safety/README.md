@@ -38,6 +38,24 @@ A sensor adds information, not safety by itself. A person who checks the box eve
 - A list of failure modes for the shell, the mount, and the roof
 - A short note on safety for children using the box
 
+## Youth Protection & Child Safety Guidelines
+
+*Written and reviewed in collaboration with local youth program leaders, educators, and childcare specialists.*
+
+1. **Active Supervision & Adult Presence:**
+   - Any community build sessions, technology petting zoos, or workshops involving minors require continuous supervision by parents, guardians, or vetted youth leaders.
+   - Maintain a strict two-deep leadership policy or open, public line-of-sight environments at all times. No adult should ever be isolated one-on-one with a minor.
+
+2. **Physical Box Safety & Anti-Entrapment:**
+   - Storage compartments and bins must be shallow, open-facing, or easily viewable from the outside so children cannot crawl inside or become trapped.
+   - All doors, hinges, and latches must incorporate smooth motion, pinch-protection gaps, and rounded edges.
+   - Absolutely no sharp tools, exposed screw tips, or hazardous materials within reach of younger children.
+
+3. **Appropriate Materials & Sharing Rules:**
+   - Only kid-safe maker components, passive electronics, and educational materials appropriate for all ages are permitted in the Swapatron bins.
+   - Strictly prohibited: chemical supplies, high-voltage items, loose lithium batteries, pressurized cylinders, or sharp-edged cutting tools.
+   - Regular weekly audits by community stewards will immediately remove any non-compliant or questionable items.
+
 ## How to start
 
 1. Read the [integrations overview](../README.md) and the rules every track follows.
